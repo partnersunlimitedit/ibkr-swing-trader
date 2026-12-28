@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-27T15:02:10-05:00",
+  "stats": {
+    "total_closed": 0,
+    "wins": 0,
+    "losses": 0,
+    "total_investigations": 0
+  },
+  "rules": {
+    "max_atr_pct": 3.396,
+    "min_atr_pct": 1.1,
+    "min_rsi": 36.0,
+    "max_rsi": 57.731,
+    "max_dist_above_sma20_pct": 2.932,
+    "min_dist_above_sma20_pct": -3.0,
+    "min_volume_ratio": 1.05,
+    "min_rel_strength_20d": 0.0,
+    "earnings_blackout_days": 10,
+    "require_spy_above_sma50": true,
+    "require_spy_above_sma20": true,
+    "ticker_cooldown_days": 14
+  },
+  "weights": {
+    "trend_alignment": 17.6,
+    "pullback_value": 28.6,
+    "volatility_fit": 19.8,
+    "volume_quality": 27.8,
+    "relative_strength": 6.2
+  },
+  "cooldowns": {
+    "WMT": "2026-12-30"
+  },
+  "sector_penalties": {
+    "Healthcare": 9.0,
+    "Technology": 4.5,
+    "Industrials": 3.0,
+    "Financials": 6.0,
+    "Energy": 3.0,
+    "Consumer Staples": 3.0
+  },
+  "learning_history": [
+    {
+      "timestamp": "2026-12-27",
+      "lesson": "Pre-trained adaptive rules from 120-day walk-forward simulation."
+    }
+  ]
+}
